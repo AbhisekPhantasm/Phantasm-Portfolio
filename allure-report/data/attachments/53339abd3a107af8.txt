@@ -1,0 +1,16 @@
+Clicking service card: Web Design & Development
+Clicking service card: App Design & Development
+Clicking service card: Graphic Design & Prototyping
+Clicking service card: Video Creation & Editing
+Clicking slider 1 on /video-editing/
+Clicking service card: Social Media Marketing
+Clicking service card: SEO
+Clicking slider 1 on /seo/
+Force clicking discover more button for: Graphic Designing
+Force clicking discover more button for: Website Development
+Force clicking discover more button for: App Development
+Force clicking discover more button for: Video Creation
+Force clicking discover more button for: Digital Marketing
+Clicking project link: Nagarajuna Hospital
+Clicking project link: Amipro
+Clicking project link: American Distributors

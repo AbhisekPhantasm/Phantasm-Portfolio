@@ -1,0 +1,18 @@
+[2026-05-05T11:53:16.173Z] [Blogs] Step 1: Navigating to Homepage
+[2026-05-05T11:53:22.985Z] [Blogs] ✅ Homepage loaded successfully
+[2026-05-05T11:53:22.986Z] [Blogs] Step 2: Clicking Blog from header navigation
+[2026-05-05T11:53:26.412Z] [Blogs] ✅ Blog page opened with list of blogs
+[2026-05-05T11:53:26.425Z] [Blogs] Found 7 blogs on page 1
+[2026-05-05T11:53:26.426Z] [Blogs] Step 3: Interacting with Blog 1
+[2026-05-05T11:53:30.452Z] [Blogs] ✅ Blog 1 opened: https://phantasm.in/organic-seo-a-guide-to-boost-your-search-visibility/
+[2026-05-05T11:53:32.617Z] [Blogs] ✅ Navigated back to Blog listing
+[2026-05-05T11:53:32.618Z] [Blogs] Step 4: Interacting with Blog 2
+[2026-05-05T11:53:36.630Z] [Blogs] ✅ Blog 2 opened: https://phantasm.in/why-wordpress-development-could-be-the-perfect-match-for-your-company/
+[2026-05-05T11:53:38.839Z] [Blogs] ✅ Navigated back to Blog listing
+[2026-05-05T11:53:38.839Z] [Blogs] Step 5: Interacting with Blog 3
+[2026-05-05T11:53:42.774Z] [Blogs] ✅ Blog 3 opened: https://phantasm.in/the-future-of-ai-in-web-development-transforming-the-industry/
+[2026-05-05T11:53:45.052Z] [Blogs] ✅ Navigated back to Blog listing
+[2026-05-05T11:53:45.053Z] [Blogs] Step 6: Interacting with Blog 4
+[2026-05-05T11:53:49.065Z] [Blogs] ✅ Blog 4 opened: https://phantasm.in/unveiling-tomorrows-apps-a-look-into-the-future-of-app-development-in-a-new-era-of-technology/
+[2026-05-05T11:53:51.218Z] [Blogs] ✅ Navigated back to Blog listing
+[2026-05-05T11:53:51.220Z] [Blogs] Step 7: Interacting with Blog 5

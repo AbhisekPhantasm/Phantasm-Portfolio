@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","238382","Phantasm Home Page Full Test","chromium","2026-05-05","passed","2026-05-05","","home.spec.ts","",""
+"","298588","Case Studies Page QA Traversal","chromium","2026-05-05","passed","2026-05-05","","case_studies.spec.ts","",""
+"","31785","About Us Page","chromium","2026-05-05","passed","2026-05-05","","about-us.spec.ts","",""
+"","95135","Careers Page QA Traversal","chromium","2026-05-05","passed","2026-05-05","","careers.spec.ts","",""
+"","59519","Blogs Page QA Traversal","chromium","2026-05-05","passed","2026-05-05","","blog.spec.ts","",""
+"","356655","Services Page Test","chromium","2026-05-05","passed","2026-05-05","","services.spec.ts","",""
